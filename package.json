@@ -1,0 +1,9 @@
+{
+  "name": "jygj-translate-proxy",
+  "version": "1.0.0",
+  "description": "记忆管家翻译中转（Zeabur）",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": {}
+}
